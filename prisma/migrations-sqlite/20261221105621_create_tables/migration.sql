@@ -1,3 +1,4 @@
+-- Retained as historical SQLite migration; PostgreSQL migrations live in prisma/migrations.
 -- CreateTable
 CREATE TABLE "users" (
     "id" TEXT NOT NULL PRIMARY KEY,
